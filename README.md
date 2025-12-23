@@ -67,9 +67,19 @@ Python_para_Excel/
 ├── Aula4.ipynb
 ├── Aula5_Colunas.ipynb
 ├── Aula6_Linhas.ipynb
+├── Aula07_PROCV.ipynb
+├── Aula08_Calculos.ipynb
+├── Aula09_Pivotando_Tabelas.ipynb
+├── Aula10_Graficos_Plotly.ipynb
+├── Gestao_Inovacao/
+│   └── app.py
 ├── Projetos/
 │   ├── Projeto01_tabela.py
-│   └── Projeto02_sidebar.py
+│   ├── Projeto02_sidebar.py
+│   ├── Projeto03_CRUD.py
+│   ├── Projeto04_view_vendas.py
+│   ├── Projeto05_Tabela_Dinamica.py
+│   └── Projeto06_Graficos.py
 ├── datasets/
 │   ├── vendas.csv
 │   ├── vendas.xlsx
@@ -99,12 +109,48 @@ Aplicação Streamlit com sidebar para seleção de colunas e filtros:
 streamlit run .\Projetos\Projeto02_sidebar.py
 ```
 
+### Projeto 03 - CRUD (Create, Read, Update, Delete)
+
+Aplicação Streamlit para adicionar novas vendas ao dataset:
+
+```bash
+streamlit run .\Projetos\Projeto03_CRUD.py
+```
+
+### Projeto 04 - Dashboard de Vendas
+
+Dashboard interativo de vendas:
+
+```bash
+streamlit run .\Projetos\Projeto04_view_vendas.py
+```
+
+### Projeto 05 - Tabela Dinâmica
+
+Tabela dinâmica configurável com pandas:
+
+```bash
+streamlit run .\Projetos\Projeto05_Tabela_Dinamica.py
+```
+
+### Projeto 06 - Gráficos com Plotly
+
+Gráficos de linha e pizza filtrados por data:
+
+```bash
+streamlit run .\Projetos\Projeto06_Graficos.py
+```
+
 ## 📚 Conteúdo das Aulas
 
 - **Aula 01-03**: Introdução e conceitos básicos
 - **Aula 4**: Trabalhando com dados
 - **Aula 5**: Manipulação de colunas
 - **Aula 6**: Manipulação de linhas
+- **Aula 7**: PROCV/mesclagem de tabelas
+- **Aula 8**: Cálculos e agregações
+- **Aula 9**: Tabelas dinâmicas e groupby
+- **Aula 10**: Gráficos interativos com Plotly
 
 ## 💡 Uso dos Datasets
 
